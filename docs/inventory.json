@@ -1,7 +1,7 @@
 {
   "source_url": "https://oldhickorybuildings.com/locations/eagle-idaho/",
-  "generated_at": "2026-11-05T14:14:13+00:00",
-  "count": 11,
+  "generated_at": "2026-11-19T14:16:57+00:00",
+  "count": 10,
   "sheds": [
     {
       "inventory_id": "01tjw00000j6kkwia3",
@@ -29,7 +29,7 @@
         "images/01tjw00000j6kkwia3_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tjw00000itlkoian",
@@ -57,7 +57,7 @@
         "images/01tjw00000itlkoian_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tjw00000ixpoeia3",
@@ -85,35 +85,7 @@
         "images/01tjw00000ixpoeia3_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
-    },
-    {
-      "inventory_id": "01tjw00000hn7l7iaj",
-      "style": "Animal Shelter",
-      "width_ft": 10,
-      "length_ft": 16,
-      "siding_color": "Hardware",
-      "roof_type": "Metal",
-      "roof_color": "Black",
-      "cash_price_usd": 5185.0,
-      "rto_36mo_usd": 240.05,
-      "rto_60mo_usd": 192.04,
-      "rto_84mo_usd": null,
-      "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000hn7l7iaj/",
-      "oh_image_urls": [
-        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000Hn7L7IAJ/featured/front_1774284420756_17742844027878941690554025113040.jpg",
-        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000Hn7L7IAJ/gallery/back_1774284438317_17742844323891660901061404765278.jpg",
-        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000Hn7L7IAJ/gallery/inside_1774284540977_17742845067735915273200233514224.jpg",
-        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000Hn7L7IAJ/gallery/interior_1774284459339_17742844516274122263998899367022.jpg"
-      ],
-      "image_files": [
-        "images/01tjw00000hn7l7iaj_0.jpg",
-        "images/01tjw00000hn7l7iaj_1.jpg",
-        "images/01tjw00000hn7l7iaj_2.jpg",
-        "images/01tjw00000hn7l7iaj_3.jpg"
-      ],
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tjw00000hyopoiab",
@@ -149,7 +121,7 @@
         "images/01tjw00000hyopoiab_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tjw00000gfhwhiat",
@@ -189,7 +161,7 @@
         "images/01tjw00000gfhwhiat_9.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tjw00000gbr6wiav",
@@ -225,7 +197,7 @@
         "images/01tjw00000gbr6wiav_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tpp00000d8xp8yan",
@@ -253,7 +225,7 @@
         "images/01tpp00000d8xp8yan_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tpp00000cmiafyap",
@@ -289,7 +261,7 @@
         "images/01tpp00000cmiafyap_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tpp000009uayiyay",
@@ -321,7 +293,7 @@
         "images/01tpp000009uayiyay_5.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     },
     {
       "inventory_id": "01tpp00000c6a3vyar",
@@ -349,7 +321,7 @@
         "images/01tpp00000c6a3vyar_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-19"
     }
   ]
 }
