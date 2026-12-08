@@ -1,8 +1,36 @@
 {
   "source_url": "https://oldhickorybuildings.com/locations/eagle-idaho/",
-  "generated_at": "2026-11-19T14:16:57+00:00",
-  "count": 10,
+  "generated_at": "2026-12-08T02:49:30+00:00",
+  "count": 11,
   "sheds": [
+    {
+      "inventory_id": "01tjw00000kgrudiaz",
+      "style": "Utility",
+      "width_ft": 10,
+      "length_ft": 20,
+      "siding_color": "Pewter Cast",
+      "roof_type": "Metal",
+      "roof_color": "Charcoal",
+      "cash_price_usd": 6987.0,
+      "rto_36mo_usd": 323.47,
+      "rto_60mo_usd": 258.78,
+      "rto_84mo_usd": null,
+      "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000kgrudiaz/",
+      "oh_image_urls": [
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000KgrUDIAZ/featured/front_1791216350276_17912163367551269013879444569112.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000KgrUDIAZ/gallery/back_1791216370441_17912163574746966273367513195621.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000KgrUDIAZ/gallery/inside_1791216588552_17912165838708108526602059422915.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000KgrUDIAZ/gallery/interior_1791216406399_17912163883034375218465220214055.jpg"
+      ],
+      "image_files": [
+        "images/01tjw00000kgrudiaz_0.jpg",
+        "images/01tjw00000kgrudiaz_1.jpg",
+        "images/01tjw00000kgrudiaz_2.jpg",
+        "images/01tjw00000kgrudiaz_3.jpg"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
     {
       "inventory_id": "01tjw00000j6kkwia3",
       "style": "Barn",
@@ -29,7 +57,7 @@
         "images/01tjw00000j6kkwia3_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tjw00000itlkoian",
@@ -57,7 +85,7 @@
         "images/01tjw00000itlkoian_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tjw00000ixpoeia3",
@@ -85,7 +113,7 @@
         "images/01tjw00000ixpoeia3_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tjw00000hyopoiab",
@@ -121,7 +149,7 @@
         "images/01tjw00000hyopoiab_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tjw00000gfhwhiat",
@@ -161,7 +189,7 @@
         "images/01tjw00000gfhwhiat_9.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tjw00000gbr6wiav",
@@ -197,7 +225,7 @@
         "images/01tjw00000gbr6wiav_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tpp00000d8xp8yan",
@@ -225,7 +253,7 @@
         "images/01tpp00000d8xp8yan_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tpp00000cmiafyap",
@@ -261,7 +289,7 @@
         "images/01tpp00000cmiafyap_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tpp000009uayiyay",
@@ -293,7 +321,7 @@
         "images/01tpp000009uayiyay_5.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     },
     {
       "inventory_id": "01tpp00000c6a3vyar",
@@ -321,7 +349,7 @@
         "images/01tpp00000c6a3vyar_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-08"
     }
   ]
 }
