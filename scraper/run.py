@@ -100,7 +100,7 @@ def run(
         session = session or scrape.make_session()
         try:
             robots = scrape.check_robots(scrape.SOURCE_URL, session)
-            html = scrape.fetch_page(scrape.SOURCE_URL, session)
+            html = scrape.fetch_listing(scrape.SOURCE_URL, session, robots)
         except scrape.RobotsDisallowed as exc:
             log.error("aborting: %s", exc)
             return EXIT_FETCH_FAILED
