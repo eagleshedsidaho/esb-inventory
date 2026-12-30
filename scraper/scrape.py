@@ -22,6 +22,7 @@ SOURCE_URL = "https://oldhickorybuildings.com/locations/eagle-idaho/"
 USER_AGENT = "ESB-Inventory-Mirror/1.0 (contact: info@eagleshedsidaho.com)"
 REQUEST_TIMEOUT = 30
 MIN_REQUEST_INTERVAL = 0.5  # seconds between any two requests
+MAX_LISTING_PAGES = 10  # stop here rather than follow page links forever
 
 log = logging.getLogger("scraper")
 
@@ -91,6 +92,31 @@ def fetch_page(url: str, session: requests.Session) -> str:
     response = session.get(url, timeout=REQUEST_TIMEOUT)
     response.raise_for_status()
     return response.text
+
+
+def next_page_url(html: str, current_url: str) -> str | None:
+    """URL behind the listing's "Next" link, or None on the last page."""
+    link = BeautifulSoup(html, "html.parser").select_one("a.next.page-numbers[href]")
+    return urljoin(current_url, link["href"]) if link else None
+
+
+def fetch_listing(url: str, session: requests.Session, rules: RobotFileParser | None) -> str:
+    """Fetch every page of the listing (Old Hickory shows 12 sheds per page).
+
+    Returns the pages' HTML joined together. If any page fails, the error
+    propagates and the run aborts, so a partial list is never published.
+    """
+    pages: list[str] = []
+    seen: set[str] = set()
+    next_url: str | None = url
+    while next_url and next_url not in seen:
+        if len(pages) == MAX_LISTING_PAGES:
+            raise requests.RequestException(f"listing has more than {MAX_LISTING_PAGES} pages")
+        ensure_allowed(rules, next_url)
+        pages.append(fetch_page(next_url, session))
+        seen.add(next_url)
+        next_url = next_page_url(pages[-1], next_url)
+    return "\n".join(pages)
 
 
 # --------------------------------------------------------------------------- parse
