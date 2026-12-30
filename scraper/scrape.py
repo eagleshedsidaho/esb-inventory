@@ -138,6 +138,7 @@ def parse_listing(html: str, base_url: str = SOURCE_URL) -> list[dict]:
                 "width": _text(card.select_one(".product-width")),
                 "length": _text(card.select_one(".product-length")),
                 "prices": _parse_prices(card),
+                "clearance": card.select_one(".product-image.clearance-condition") is not None,
                 "image_urls": [urljoin(base_url, image["src"])] if image else [],
             }
         )
