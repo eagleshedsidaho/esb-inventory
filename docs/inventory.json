@@ -1,8 +1,86 @@
 {
   "source_url": "https://oldhickorybuildings.com/locations/eagle-idaho/",
-  "generated_at": "2026-12-08T02:49:30+00:00",
-  "count": 11,
+  "generated_at": "2026-12-30T14:56:17+00:00",
+  "count": 14,
   "sheds": [
+    {
+      "inventory_id": "01tpp00000d3tnlyan",
+      "style": "Utility",
+      "width_ft": 8,
+      "length_ft": 12,
+      "siding_color": "Tricorn Black",
+      "roof_type": "Metal",
+      "roof_color": "Black",
+      "cash_price_usd": 3236.0,
+      "rto_36mo_usd": 149.81,
+      "rto_60mo_usd": 119.85,
+      "rto_84mo_usd": null,
+      "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp00000d3tnlyan/",
+      "oh_image_urls": [
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D3TNlYAN/featured/front_1759783392830_image.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D3TNlYAN/gallery/back_1759783423718_image.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D3TNlYAN/gallery/inside_1759783574390_image.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D3TNlYAN/gallery/interior_1759783533899_image.jpg"
+      ],
+      "image_files": [
+        "images/01tpp00000d3tnlyan_0.jpg",
+        "images/01tpp00000d3tnlyan_1.jpg",
+        "images/01tpp00000d3tnlyan_2.jpg",
+        "images/01tpp00000d3tnlyan_3.jpg"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "inventory_id": "01tpp00000d1kbhyan",
+      "style": "Lofted Barn",
+      "width_ft": 8,
+      "length_ft": 12,
+      "siding_color": "Rustic Red",
+      "roof_type": "Metal",
+      "roof_color": "Burnished Slate",
+      "cash_price_usd": 4008.0,
+      "rto_36mo_usd": 185.56,
+      "rto_60mo_usd": 148.44,
+      "rto_84mo_usd": null,
+      "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp00000d1kbhyan/",
+      "oh_image_urls": [
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D1KBhYAN/featured/front_1759363191751_image.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D1KBhYAN/gallery/back_1759363205471_image.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D1KBhYAN/gallery/inside_1759363285292_image.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D1KBhYAN/gallery/interior_1759363237998_image.jpg"
+      ],
+      "image_files": [
+        "images/01tpp00000d1kbhyan_0.jpg",
+        "images/01tpp00000d1kbhyan_1.jpg",
+        "images/01tpp00000d1kbhyan_2.jpg",
+        "images/01tpp00000d1kbhyan_3.jpg"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
+    {
+      "inventory_id": "01tpp0000083l3jyau",
+      "style": "Chicken Coop",
+      "width_ft": 6,
+      "length_ft": 8,
+      "siding_color": "Rustic Red",
+      "roof_type": "Metal",
+      "roof_color": "Black",
+      "cash_price_usd": 3136.0,
+      "rto_36mo_usd": 145.19,
+      "rto_60mo_usd": 116.15,
+      "rto_84mo_usd": null,
+      "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp0000083l3jyau/",
+      "oh_image_urls": [
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP0000083L3JYAU/featured/j25703.jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP0000083L3JYAU/gallery/J25703%20(3).jpg",
+        "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP0000083L3JYAU/gallery/J25703%20(4).jpg"
+      ],
+      "image_files": [],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
     {
       "inventory_id": "01tjw00000kgrudiaz",
       "style": "Utility",
@@ -29,7 +107,7 @@
         "images/01tjw00000kgrudiaz_3.jpg"
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tjw00000j6kkwia3",
@@ -57,7 +135,7 @@
         "images/01tjw00000j6kkwia3_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tjw00000itlkoian",
@@ -85,7 +163,7 @@
         "images/01tjw00000itlkoian_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tjw00000ixpoeia3",
@@ -113,7 +191,7 @@
         "images/01tjw00000ixpoeia3_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tjw00000hyopoiab",
@@ -149,7 +227,7 @@
         "images/01tjw00000hyopoiab_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tjw00000gfhwhiat",
@@ -189,7 +267,7 @@
         "images/01tjw00000gfhwhiat_9.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tjw00000gbr6wiav",
@@ -225,7 +303,7 @@
         "images/01tjw00000gbr6wiav_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tpp00000d8xp8yan",
@@ -253,7 +331,7 @@
         "images/01tpp00000d8xp8yan_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tpp00000cmiafyap",
@@ -289,7 +367,7 @@
         "images/01tpp00000cmiafyap_7.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tpp000009uayiyay",
@@ -321,7 +399,7 @@
         "images/01tpp000009uayiyay_5.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     },
     {
       "inventory_id": "01tpp00000c6a3vyar",
@@ -349,7 +427,7 @@
         "images/01tpp00000c6a3vyar_3.jpg"
       ],
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-30"
     }
   ]
 }
