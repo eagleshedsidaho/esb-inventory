@@ -1,6 +1,6 @@
 {
   "source_url": "https://oldhickorybuildings.com/locations/eagle-idaho/",
-  "generated_at": "2026-12-30T14:56:17+00:00",
+  "generated_at": "2026-12-30T15:02:06+00:00",
   "count": 14,
   "sheds": [
     {
@@ -77,7 +77,11 @@
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP0000083L3JYAU/gallery/J25703%20(3).jpg",
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP0000083L3JYAU/gallery/J25703%20(4).jpg"
       ],
-      "image_files": [],
+      "image_files": [
+        "images/01tpp0000083l3jyau_0.jpg",
+        "images/01tpp0000083l3jyau_1.jpg",
+        "images/01tpp0000083l3jyau_2.jpg"
+      ],
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30"
     },
