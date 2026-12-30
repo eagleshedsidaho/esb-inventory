@@ -1,6 +1,6 @@
 {
   "source_url": "https://oldhickorybuildings.com/locations/eagle-idaho/",
-  "generated_at": "2026-12-30T15:02:06+00:00",
+  "generated_at": "2026-12-30T15:10:08+00:00",
   "count": 14,
   "sheds": [
     {
@@ -15,6 +15,7 @@
       "rto_36mo_usd": 149.81,
       "rto_60mo_usd": 119.85,
       "rto_84mo_usd": null,
+      "clearance": true,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp00000d3tnlyan/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D3TNlYAN/featured/front_1759783392830_image.jpg",
@@ -43,6 +44,7 @@
       "rto_36mo_usd": 185.56,
       "rto_60mo_usd": 148.44,
       "rto_84mo_usd": null,
+      "clearance": true,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp00000d1kbhyan/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D1KBhYAN/featured/front_1759363191751_image.jpg",
@@ -71,6 +73,7 @@
       "rto_36mo_usd": 145.19,
       "rto_60mo_usd": 116.15,
       "rto_84mo_usd": null,
+      "clearance": true,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp0000083l3jyau/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP0000083L3JYAU/featured/j25703.jpg",
@@ -97,6 +100,7 @@
       "rto_36mo_usd": 323.47,
       "rto_60mo_usd": 258.78,
       "rto_84mo_usd": null,
+      "clearance": false,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000kgrudiaz/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000KgrUDIAZ/featured/front_1791216350276_17912163367551269013879444569112.jpg",
@@ -125,6 +129,7 @@
       "rto_36mo_usd": 145.41,
       "rto_60mo_usd": 116.32,
       "rto_84mo_usd": null,
+      "clearance": false,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000j6kkwia3/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000J6KKWIA3/featured/front_1782416604610_17824165928246804722992995783483.jpg",
@@ -153,6 +158,7 @@
       "rto_36mo_usd": 346.3,
       "rto_60mo_usd": 277.04,
       "rto_84mo_usd": null,
+      "clearance": false,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000itlkoian/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000ItLKoIAN/featured/front_1780098279856_1780098258444978430908707515457.jpg",
@@ -181,6 +187,7 @@
       "rto_36mo_usd": 266.02,
       "rto_60mo_usd": 212.81,
       "rto_84mo_usd": null,
+      "clearance": false,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000ixpoeia3/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000IxPOEIA3/featured/front_1781020258825_17810202501788170149817393382510.jpg",
@@ -209,6 +216,7 @@
       "rto_36mo_usd": 197.15,
       "rto_60mo_usd": 157.72,
       "rto_84mo_usd": null,
+      "clearance": false,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000hyopoiab/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000HyopoIAB/featured/front_1774900142395_1774900135472543058755278119794.jpg",
@@ -245,6 +253,7 @@
       "rto_36mo_usd": 374.04,
       "rto_60mo_usd": 299.23,
       "rto_84mo_usd": null,
+      "clearance": false,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000gfhwhiat/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000GFhwHIAT/featured/front_1772576455464_17725764460681162684790448869570.jpg",
@@ -285,6 +294,7 @@
       "rto_36mo_usd": 236.3,
       "rto_60mo_usd": 189.04,
       "rto_84mo_usd": null,
+      "clearance": true,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000gbr6wiav/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000GbR6WIAV/featured/front_1765928418880_17659284126368732919363794392092.jpg",
@@ -321,6 +331,7 @@
       "rto_36mo_usd": 187.78,
       "rto_60mo_usd": 150.22,
       "rto_84mo_usd": null,
+      "clearance": true,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp00000d8xp8yan/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000D8XP8YAN/featured/front_1760048269108_image.jpg",
@@ -349,6 +360,7 @@
       "rto_36mo_usd": 281.3,
       "rto_60mo_usd": 225.04,
       "rto_84mo_usd": null,
+      "clearance": true,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp00000cmiafyap/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000CMIAfYAP/featured/front_1755645093180_17556450743431818774188167735134.jpg",
@@ -385,6 +397,7 @@
       "rto_36mo_usd": 359.81,
       "rto_60mo_usd": 287.85,
       "rto_84mo_usd": null,
+      "clearance": true,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp000009uayiyay/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP000009uaYIYAY/featured/1745980689029.jpg",
@@ -417,6 +430,7 @@
       "rto_36mo_usd": 484.7,
       "rto_60mo_usd": 387.76,
       "rto_84mo_usd": null,
+      "clearance": true,
       "oh_detail_url": "https://oldhickorybuildings.com/product/01tpp00000c6a3vyar/",
       "oh_image_urls": [
         "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tPP00000C6a3VYAR/featured/front_1754692793516_image.jpg",

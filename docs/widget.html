@@ -164,6 +164,7 @@ body {
 }
 
 .esb-card {
+  position: relative; /* anchors .esb-card-ribbon */
   display: flex;
   flex-direction: column;
   background: var(--esb-card);
@@ -193,6 +194,26 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+/* Red corner banner, like the one on Old Hickory's own clearance sheds. */
+.esb-card-ribbon {
+  position: absolute;
+  top: 26px;
+  right: -44px;
+  width: 172px;
+  padding: 5px 0;
+  transform: rotate(45deg);
+  background: #ca2c2c;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.25rem;
+  letter-spacing: 0.05em;
+  text-align: center;
+  text-transform: uppercase;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
 }
 
 .esb-card-body {
@@ -539,6 +560,9 @@ html:not(.js) .esb-status {
       photo.textContent = "Photo coming soon";
     }
     li.appendChild(photo);
+
+    // Red corner banner on sheds that Old Hickory marks as clearance.
+    if (shed.clearance) li.appendChild(el("span", "esb-card-ribbon", "Clearance"));
 
     var body = el("div", "esb-card-body");
     body.appendChild(el("h3", "esb-card-title", title));
