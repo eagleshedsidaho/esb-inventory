@@ -19,6 +19,7 @@ SHED_FIELDS = (
     "rto_36mo_usd",
     "rto_60mo_usd",
     "rto_84mo_usd",
+    "clearance",
     "oh_detail_url",
     "oh_image_urls",
     "image_files",
@@ -98,7 +99,7 @@ def normalize_shed(raw: dict, seen_on: str) -> dict:
     """Build a canonical shed record from the raw values a parser extracted.
 
     `raw` keys: detail_url, style, width, length, siding_color, roof_type,
-    roof_color, prices (label -> text), image_urls.
+    roof_color, prices (label -> text), clearance, image_urls.
     """
     detail_url = raw.get("detail_url")
     shed = dict.fromkeys(SHED_FIELDS)
@@ -110,6 +111,7 @@ def normalize_shed(raw: dict, seen_on: str) -> dict:
         siding_color=clean_text(raw.get("siding_color")),
         roof_type=clean_text(raw.get("roof_type")),
         roof_color=clean_text(raw.get("roof_color")),
+        clearance=bool(raw.get("clearance")),
         oh_detail_url=detail_url,
         oh_image_urls=_dedupe(raw.get("image_urls") or []),
         image_files=[],
