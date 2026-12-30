@@ -152,6 +152,9 @@
     }
     li.appendChild(photo);
 
+    // Red corner banner on sheds that Old Hickory marks as clearance.
+    if (shed.clearance) li.appendChild(el("span", "esb-card-ribbon", "Clearance"));
+
     var body = el("div", "esb-card-body");
     body.appendChild(el("h3", "esb-card-title", title));
 
