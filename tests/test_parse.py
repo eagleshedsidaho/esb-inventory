@@ -88,6 +88,7 @@ def test_first_shed_parsed_exactly(sheds):
         "rto_36mo_usd": 145.41,
         "rto_60mo_usd": 116.32,
         "rto_84mo_usd": None,
+        "clearance": False,
         "oh_detail_url": "https://oldhickorybuildings.com/product/01tjw00000j6kkwia3/",
         "oh_image_urls": [
             "https://ohbprodinv.s3.us-east-2.amazonaws.com/01tJw00000J6KKWIA3/featured/"
@@ -185,6 +186,15 @@ def test_84_month_rto_is_parsed_when_present():
     assert shed["cash_price_usd"] == 5000.0
     assert shed["rto_84mo_usd"] == 99.50
     assert shed["rto_36mo_usd"] is None
+
+
+def test_clearance_flag_follows_old_hickory_mark():
+    marked = card(href="/product/aaa111/").replace(
+        'class="product-image"', 'class="product-image clearance-condition"'
+    )
+    html = f"<ul>{marked}{card(href='/product/bbb222/')}</ul>"
+    sheds = scrape.build_inventory(html, today=TODAY)
+    assert [s["clearance"] for s in sheds] == [True, False]
 
 
 def test_card_without_product_link_is_skipped():
