@@ -27,7 +27,7 @@ from scraper.scrape import REQUEST_TIMEOUT
 MAX_IMAGE_BYTES = 20 * 1024 * 1024
 MAX_EDGE_PX = 1600
 JPEG_QUALITY = 82
-ALLOWED_FORMATS = {"JPEG", "PNG"}
+ALLOWED_FORMATS = {"JPEG", "MPO", "PNG"}
 IMAGES_URL_PREFIX = "images/"  # relative to docs/, where the widget is served
 # Only files matching our own naming scheme are ever pruned.
 _CACHE_FILE_RE = re.compile(r"^[0-9a-z]+_\d+\.(jpg|tmp)$")
